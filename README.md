@@ -12,18 +12,27 @@ already lives: your system's git credential helpers and `ssh-agent`. The app
 never sees, stores, or asks for a password — it just shells out to `git` the
 same way a terminal would.
 
+![BranchPilot commit graph with branches, tags and a merge](docs/screenshots/01-commit-graph.png)
+
+```sh
+sudo snap install branchpilot
+```
+
+[Watch the 90-second demo on YouTube](https://www.youtube.com/watch?v=CubFFtDWkfU)
+
 **Documentation:** step-by-step guides at [learn.dhivalabs.com](https://learn.dhivalabs.com/apps/branchpilot/): [install](https://learn.dhivalabs.com/apps/branchpilot/install) · [beginner guide](https://learn.dhivalabs.com/apps/branchpilot/getting-started) · [troubleshooting](https://learn.dhivalabs.com/apps/branchpilot/faq). New to the topic? Try the [Git and version control](https://learn.dhivalabs.com/tracks/git/) learning track.
 
 Built with Flutter (Linux desktop target) and Riverpod for state management.
 
 ## Screenshots
 
-None yet — this machine builds and tests BranchPilot headlessly (GNOME
-Wayland here blocks the screenshot APIs a build agent would otherwise use),
-so no real window capture exists to show honestly. Screenshots will be added
-once the app has had a first real interactive run. In the meantime, `flutter
-test integration_test/*.dart -d linux` is the actual proof the UI works —
-every flow below is driven end-to-end against a real windowed build.
+**Hunk-level staging** — review a diff and stage a whole file or a single hunk:
+
+![Diff view with Stage hunk and Stage file buttons](docs/screenshots/02-diff-hunk-staging.png)
+
+**Interactive rebase** — a dialog listing the commits to rebase, each with a pick action:
+
+![Interactive rebase dialog listing five commits, each set to pick](docs/screenshots/04-interactive-rebase.png)
 
 ## Features
 
